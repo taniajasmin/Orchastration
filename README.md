@@ -16,7 +16,6 @@ Keeps track of prompt versions per template, allows site-specific change request
 ## Project Structure
 
 ```text
-.
 ├── app.py          # FastAPI endpoints: run test + publish
 ├── ai.py           # Prompt similarity comparison logic (OpenAI)
 ├── db.py           # SQLAlchemy engine & session setup
